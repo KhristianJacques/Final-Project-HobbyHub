@@ -71,6 +71,9 @@ The following **additional** features are implemented:
 GIF created with ...  
 [ScreenToGif](https://www.screentogif.com/) for Windows
 
+The Netlify link
+https://candid-bonbon-1e7963.netlify.app/
+
 
 ## Notes
 
